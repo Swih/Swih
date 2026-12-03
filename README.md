@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Dayan Decamp — agent tooling, MCP servers, automation, indie games" width="100%"/>
+  <img src="./assets/header.jpg" alt="Dayan Decamp — agent tooling, MCP servers, automation, indie games" width="100%"/>
 </div>
 
 <br/>
