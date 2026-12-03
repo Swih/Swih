@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Dayan Decamp — agent tooling, MCP servers, automation, indie games">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0706"/>
+      <stop offset="0.45" stop-color="#1c0d08"/>
+      <stop offset="0.72" stop-color="#7a2a0c"/>
+      <stop offset="0.9" stop-color="#e8650f"/>
+      <stop offset="1" stop-color="#ffb21a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe27a" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ffb21a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff7a00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0706" stop-opacity="0.82"/>
+      <stop offset="0.55" stop-color="#0b0706" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0b0706" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .star { fill: #ffe9b0; animation: tw 4s ease-in-out infinite; }
+      .s2 { animation-delay: 1.3s; } .s3 { animation-delay: 2.6s; } .s4 { animation-delay: 0.7s; }
+      @keyframes tw { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+      .sun { animation: pulse 6s ease-in-out infinite; transform-origin: 905px 262px; }
+      @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.85; } 50% { transform: scale(1.12); opacity: 1; } }
+      .name { font: 700 54px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #fff4d6; letter-spacing: -1px; }
+      .alias { font: 500 17px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #ffcc00; letter-spacing: 3px; }
+      .line { font: 400 19px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #f3d9a4; }
+      .cursor { fill: #ffcc00; animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .star, .sun, .cursor { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#sky)"/>
+
+  <g>
+    <rect class="star" x="72" y="34" width="2" height="2"/>
+    <rect class="star s2" x="188" y="72" width="2" height="2"/>
+    <rect class="star s3" x="301" y="26" width="3" height="3"/>
+    <rect class="star s4" x="417" y="58" width="2" height="2"/>
+    <rect class="star s2" x="532" y="22" width="2" height="2"/>
+    <rect class="star" x="610" y="88" width="2" height="2"/>
+    <rect class="star s3" x="705" y="40" width="3" height="3"/>
+    <rect class="star s4" x="798" y="76" width="2" height="2"/>
+    <rect class="star" x="866" y="24" width="2" height="2"/>
+    <rect class="star s2" x="951" y="62" width="3" height="3"/>
+    <rect class="star s3" x="1040" y="34" width="2" height="2"/>
+    <rect class="star s4" x="1123" y="92" width="2" height="2"/>
+    <rect class="star" x="1162" y="20" width="2" height="2"/>
+    <rect class="star s2" x="352" y="112" width="2" height="2"/>
+    <rect class="star s3" x="760" y="124" width="2" height="2"/>
+  </g>
+
+  <circle class="sun" cx="905" cy="262" r="92" fill="url(#glow)"/>
+  <circle cx="905" cy="262" r="20" fill="#ffe27a"/>
+
+  <!-- far range -->
+  <g>
+    <polygon points="560,268 640,226 700,268" fill="#b3480c"/>
+    <polygon points="640,226 700,268 672,268" fill="#8f380a"/>
+    <polygon points="690,268 770,214 850,268" fill="#b9500e"/>
+    <polygon points="770,214 850,268 806,268" fill="#933c0a"/>
+    <polygon points="960,268 1030,222 1100,268" fill="#b9500e"/>
+    <polygon points="1030,222 1100,268 1062,268" fill="#933c0a"/>
+    <polygon points="1080,268 1150,236 1200,262 1200,268" fill="#a8440c"/>
+    <rect x="540" y="266" width="660" height="10" fill="#8f380a"/>
+  </g>
+
+  <!-- mid range -->
+  <g>
+    <polygon points="380,300 500,206 600,300" fill="#7a2f0a"/>
+    <polygon points="500,206 600,300 548,300" fill="#5c2207"/>
+    <polygon points="500,206 470,300 380,300" fill="#8c380c"/>
+    <polygon points="590,300 700,244 800,300" fill="#6b2908"/>
+    <polygon points="700,244 800,300 748,300" fill="#4f1d06"/>
+    <polygon points="1000,300 1110,232 1200,290 1200,300" fill="#6b2908"/>
+    <polygon points="1110,232 1200,290 1200,300 1150,300" fill="#4f1d06"/>
+    <polygon points="800,300 880,276 960,300" fill="#5a2207"/>
+  </g>
+
+  <!-- near range -->
+  <g>
+    <polygon points="0,340 0,238 120,170 250,340" fill="#3a1505"/>
+    <polygon points="120,170 250,340 170,340" fill="#260d03"/>
+    <polygon points="120,170 90,340 0,340 0,238" fill="#4a1c07"/>
+    <polygon points="200,340 330,246 470,340" fill="#2f1104"/>
+    <polygon points="330,246 470,340 392,340" fill="#1d0a02"/>
+    <polygon points="440,340 560,290 700,340" fill="#260d03"/>
+    <polygon points="680,340 860,304 1040,340" fill="#1d0a02"/>
+    <polygon points="1000,340 1130,296 1200,318 1200,340" fill="#260d03"/>
+  </g>
+
+  <rect width="760" height="340" fill="url(#fade)"/>
+
+  <text class="alias" x="64" y="96">SWIH · ZOPLOP</text>
+  <text class="name" x="62" y="158">Dayan Decamp</text>
+  <text class="line" x="64" y="200">Tooling that lets AI agents work inside real systems.</text>
+  <text class="line" x="64" y="230">MCP servers · agent harnesses · automation · indie games<tspan class="cursor"> ▍</tspan></text>
+</svg>
