@@ -65,12 +65,6 @@ Also: [decant-extension](https://github.com/Swih/decant-extension) (any web page
 
 Agents: Claude Code, Codex, MCP, Agent SDK · Automation: Blue Prism, Playwright, n8n
 
-## Activity
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Swih/Swih/output/snake.svg" alt="Contribution graph" width="100%"/>
-</div>
-
 ## Contact
 
 <p>
